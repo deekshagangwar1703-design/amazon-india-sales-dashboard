@@ -1,23 +1,24 @@
-# Amazon India Sales & Profit Performance Dashboard
+# Amazon India Sales Dashboard
 
-## 1. Project Overview
-This interactive dashboard analyzes **10,000 e-commerce orders** across Amazon India from **January 2024 to August 2026** to help leadership track revenue growth, category profitability, order leakage from returns/cancellations, and regional demand.
+**Student:** Deeksha Gangwar | **Tool used:** Excel / Google Sheets
 
-- **Target Audience:** E-Commerce Business Leadership & Category Managers
-- **Tool Used:** Microsoft Excel / Google Sheets (`.xlsx`)
-- **Dataset Size:** 10,000 rows × 13 original columns (+ 5 derived columns)
+## 1. Project overview
+This interactive dashboard analyzes **10,000 e-commerce orders** across Amazon India from **January 2024 to August 2026** to address revenue concentration, profit margin stability, and order leakage from returns and cancellations. It is built for **e-commerce leadership, category managers, and operations teams** to monitor monthly trends, evaluate regional performance, and identify high-return product categories.
 
-## 2. Data Preparation & KPI Definitions
-### Data Checks Performed
-- Verified row count (`10,000` order records) and checked for duplicate `Order_ID` entries (0 duplicates found).
-- Audited missing values across all columns and preserved the original `Order_Date` column intact.
-- Created 5 derived helper columns (`Month_Year`, `Year`, `Net_Sales_INR`, `Is_Returned`, `Is_Cancelled`) to support time-series grouping and loss analysis.
+## 2. Dataset
+- **Size & Date Range:** **10,000 rows × 13 original columns** (+ 5 derived columns), covering **January 2024 to August 2026**.
+- **Sections Covered:**
+  - **Overall Performance:** Total Sales (`₹ 15.58 Cr`), Total Profit (`₹ 3.32 Cr`), Profit Margin (`21.29%`), Total Orders (`10,000`), Units Sold (`24,926`), Average Order Value (`₹ 15,579`), and Monthly Sales & Profit Trends.
+  - **Category & Product Performance:** Sales, profit, and unit volume across 5 product categories plus the Top 10 highest-grossing products.
+  - **Order Status & Loss Analysis:** Order breakdown across Delivered (`81.44%`), Shipped (`8.68%`), Cancelled (`5.00%`), and Returned (`4.85%`) statuses.
+  - **Payment, Fulfillment & Geography:** Revenue and profitability across payment methods, fulfillment channels (`Amazon FBA`, `Seller Flex`, `Merchant FBM`), and 10 Indian states.
 
-### Handling of Cancelled & Returned Orders
-- In the raw dataset, `Profit_INR` is `₹ 0` for all **Cancelled** (`500` orders) and **Returned** (`485` orders) transactions, while `Total_Sales_INR` records gross order value.
-- Gross KPIs track total order demand (`₹ 15.58 Cr`), while `Net_Sales_INR` isolates fulfilled order revenue (`₹ 14.01 Cr`) and dedicated Return/Cancellation Rate KPIs track operational leakage.
+## 3. Data preparation
+- **Checks done:** Verified all `10,000` records for duplicate `Order_ID` entries (`0` duplicates found), audited missing values across all columns, and kept the original `Order_Date` column intact.
+- **Fields I created:** Added 5 helper columns (`Month_Year`, `Year`, `Net_Sales_INR`, `Is_Returned`, `Is_Cancelled`) using formulas to group monthly trends and flag returned/cancelled transactions.
+- **How I treated cancelled and returned orders:** In the raw dataset, `Profit_INR` is `₹ 0` for all **Cancelled** (`500`) and **Returned** (`485`) orders while `Total_Sales_INR` records gross demand. Gross KPIs track total order volume (`₹ 15.58 Cr`), `Net_Sales_INR` isolates fulfilled order revenue (`₹ 14.01 Cr`), and dedicated Return/Cancellation Rate KPIs measure operational leakage (`9.85%` combined).
 
-### Core KPI Formulas
+## 4. KPI definitions
 - **Total Sales (Gross):** `=SUM(Total_Sales_INR)` → **₹ 15.58 Cr**
 - **Total Profit:** `=SUM(Profit_INR)` → **₹ 3.32 Cr**
 - **Total Orders:** `=COUNTA(Order_ID)` → **10,000**
@@ -27,27 +28,25 @@ This interactive dashboard analyzes **10,000 e-commerce orders** across Amazon I
 - **Return Rate %:** `=Returned Orders / Total Orders` → **4.85%**
 - **Cancellation Rate %:** `=Cancelled Orders / Total Orders` → **5.00%**
 
-## 3. Dashboard Preview
-![Amazon India Sales & Profit Dashboard](Screenshots/EXACT_FILENAME_HERE)
+## 5. Dashboard preview
+![Dashboard](screenshots/dashboard.png)
 
-## 4. Key Insights & Findings
-1. **Electronics Dominates Revenue & Profit:** **Electronics & Mobiles** generates **₹ 12.36 Cr** (**79.3%** of total sales) and **₹ 2.63 Cr** in profit (**21.29%** margin), followed by **Home & Kitchen** (**₹ 1.80 Cr** sales, **₹ 38.15 Lakh** profit).
-2. **Strong Overall Fulfilment & Margin Stability:** Out of 10,000 orders, **81.44%** (`8,144`) are Delivered and **8.68%** (`868`) are Shipped, maintaining a healthy **21.29%** overall profit margin across the 2024–2026 period.
-3. **Nearly 10% Order Leakage from Returns & Cancellations:** Combined returns (**4.85%**, `485` orders) and cancellations (**5.00%**, `500` orders) account for **9.85%** of total order volume—representing **₹ 1.56 Cr** in unrealized gross sales (`₹ 79.61 Lakh` returned + `₹ 76.88 Lakh` cancelled).
-4. **Top 3 States Drive Nearly Half of National Sales:** **Maharashtra** (**₹ 2.96 Cr**, `1,838` orders), **Karnataka** (**₹ 2.44 Cr**, `1,515` orders), and **Delhi** (**₹ 2.23 Cr**, `1,441` orders) lead all 10 states, together contributing **49.0%** of total revenue.
-5. **High-Ticket Electronics Lead Product Revenue:** Flagship smartphones, laptops, and appliances dominate the Top 10 products list due to high unit prices compared to Pantry & Groceries (**₹ 15.25 Lakh** total sales across `987` orders).
+## 6. Key findings
+1. **Electronics Drives Nearly Four-Fifths of Revenue:** **Electronics & Mobiles** generates **₹ 12.36 Cr** (**79.3%** of total sales) and **₹ 2.63 Cr** in profit (**21.29%** margin), making overall business revenue heavily dependent on high-ticket electronics rather than high-frequency everyday categories like Pantry & Groceries (**₹ 15.25 Lakh**).
+2. **Nearly 10% of Orders Fail Due to Returns and Cancellations:** Combined returns (**4.85%**, `485` orders) and cancellations (**5.00%**, `500` orders) represent **9.85%** of all orders, resulting in **₹ 1.56 Cr** of unrealized gross sales (`₹ 79.61 Lakh` returned + `₹ 76.88 Lakh` cancelled) where profit drops to zero.
+3. **Top Three Metro States Generate Nearly Half of National Sales:** **Maharashtra** (**₹ 2.96 Cr**, `1,838` orders), **Karnataka** (**₹ 2.44 Cr**, `1,515` orders), and **Delhi** (**₹ 2.23 Cr**, `1,441` orders) account for **49.0%** of total revenue, showing strong urban demand concentration compared to tier-2 states.
 
-## 5. Business Recommendations
-1. **Target Return Reduction in High-Value Electronics:** Introduce pre-shipment quality checks, clearer product specification guides, and installation support for top Electronics SKUs to reduce the **4.85%** return rate and recover lost margin.
-2. **Expand Regional Inventory in Top Metro Hubs:** Pre-position fast-moving Electronics and Home & Kitchen inventory in **Maharashtra, Karnataka, and Delhi** fulfillment centers to speed up delivery and cut the **5.00%** cancellation rate.
-3. **Cross-Sell High-Margin Accessories & Home Goods:** Bundle **Home & Kitchen** and **Beauty & Personal Care** items during checkout for Electronics buyers to grow order frequency without relying solely on high-ticket items.
+## 7. Recommendations
+1. **Reduce Electronics Return Leakage Through Pre-Shipment Verification:** Introduce stricter quality checks, clearer product specification guides, and unboxing/installation support for top Electronics SKUs—addressing the **4.85%** return rate that erodes profit in our largest revenue category (**79.3%** of sales).
+2. **Pre-Position Fast-Moving Inventory in Top Metro Fulfillment Hubs:** Allocate higher stock buffers of top Electronics and Home & Kitchen items to **Maharashtra, Karnataka, and Delhi** fulfillment centers to shorten delivery times and cut the **5.00%** cancellation rate across our **49.0%** core revenue markets.
+3. **Bundle High-Margin Accessories and Home Goods at Checkout:** Offer cross-sell bundles pairing **Home & Kitchen** (`₹ 1.80 Cr` sales) and **Beauty & Personal Care** items with Electronics orders to diversify revenue beyond single high-ticket purchases.
 
-## 6. How to Use the Interactive Filters
-- On the **`Dashboard`** tab, use cells **`I4` (Filter Year)** and **`J4` (Filter Category)** to dynamically recalculate all 8 KPI cards:
-  - **Filter Year (`I4`):** Enter `All`, `2024`, `2025`, or `2026`.
-  - **Filter Category (`J4`):** Enter `All`, `Electronics & Mobiles`, `Home & Kitchen`, `Fashion & Apparel`, `Beauty & Personal Care`, or `Books & Media`.
+## 8. How to use the dashboard
+- **Interactive Filter Cells (`Dashboard` tab):**
+  - **Filter Year (`Cell I4`):** Type `All`, `2024`, `2025`, or `2026` to filter all 8 dynamic KPI cards by year.
+  - **Filter Category (`Cell J4`):** Type `All`, `Electronics & Mobiles`, `Home & Kitchen`, `Fashion & Apparel`, `Beauty & Personal Care`, or `Books & Media` to isolate category-level KPIs.
 
-## 7. Limitations & Future Scope
-- **Dataset Scope:** Covers 10 sampled Indian states over 32 months (`Jan 2024 – Aug 2026`) without customer-level repeat purchase IDs or marketing acquisition cost data.
-- **Future Enhancements:** Adding customer cohort retention metrics, granular return reason codes, and delivery SLA turnaround times would enable deeper operational root-cause analysis.
+## 9. Limitations
+- **Data Scope:** The dataset covers 10 sampled Indian states over 32 months (`Jan 2024 – Aug 2026`) and does not include customer repeat-purchase IDs, marketing spend, or granular return reason codes (e.g., damaged vs. wrong item).
 -
+
