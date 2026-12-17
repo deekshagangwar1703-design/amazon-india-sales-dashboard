@@ -28,7 +28,7 @@ This interactive dashboard analyzes **10,000 e-commerce orders** across Amazon I
 - **Cancellation Rate %:** `=Cancelled Orders / Total Orders` → **5.00%**
 
 ## 3. Dashboard Preview
-![Amazon India Sales & Profit Dashboard](Screenshots/dashboard.png)
+![Amazon India Sales & Profit Dashboard](Screenshots/EXACT_FILENAME_HERE)
 
 ## 4. Key Insights & Findings
 1. **Electronics Dominates Revenue & Profit:** **Electronics & Mobiles** generates **₹ 12.36 Cr** (**79.3%** of total sales) and **₹ 2.63 Cr** in profit (**21.29%** margin), followed by **Home & Kitchen** (**₹ 1.80 Cr** sales, **₹ 38.15 Lakh** profit).
