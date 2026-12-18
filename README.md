@@ -10,7 +10,7 @@ This interactive dashboard analyzes **10,000 e-commerce orders** across Amazon I
 - **Sections Covered:**
   - **Overall Performance:** Total Sales (`₹ 15.58 Cr`), Total Profit (`₹ 3.32 Cr`), Profit Margin (`21.29%`), Total Orders (`10,000`), Units Sold (`24,926`), Average Order Value (`₹ 15,579`), and Monthly Sales & Profit Trends.
   - **Category & Product Performance:** Sales, profit, and unit volume across 5 product categories plus the Top 10 highest-grossing products.
-  - **Order Status & Loss Analysis:** Order breakdown across Delivered (`81.44%`), Shipped (`8.68%`), Cancelled (`5.00%`), and Returned (`4.85%`) statuses.
+  - **Order Status & Loss Analysis:** Order breakdown across Delivered (`81.47%`), Shipped (`8.68%`), Cancelled (`5.00%`), and Returned (`4.85%`) statuses.
   - **Payment, Fulfillment & Geography:** Revenue and profitability across payment methods, fulfillment channels (`Amazon FBA`, `Seller Flex`, `Merchant FBM`), and 10 Indian states.
 
 ## 3. Data preparation
@@ -34,7 +34,7 @@ This interactive dashboard analyzes **10,000 e-commerce orders** across Amazon I
 ## 6. Key findings
 1. **Electronics Drives Nearly Four-Fifths of Revenue:** **Electronics & Mobiles** generates **₹ 12.36 Cr** (**79.3%** of total sales) and **₹ 2.63 Cr** in profit (**21.29%** margin), making overall business revenue heavily dependent on high-ticket electronics rather than high-frequency everyday categories like Pantry & Groceries (**₹ 15.25 Lakh**).
 2. **Nearly 10% of Orders Fail Due to Returns and Cancellations:** Combined returns (**4.85%**, `485` orders) and cancellations (**5.00%**, `500` orders) represent **9.85%** of all orders, resulting in **₹ 1.56 Cr** of unrealized gross sales (`₹ 79.61 Lakh` returned + `₹ 76.88 Lakh` cancelled) where profit drops to zero.
-3. **Top Three Metro States Generate Nearly Half of National Sales:** **Maharashtra** (**₹ 2.96 Cr**, `1,838` orders), **Karnataka** (**₹ 2.44 Cr**, `1,515` orders), and **Delhi** (**₹ 2.23 Cr**, `1,441` orders) account for **49.0%** of total revenue, showing strong urban demand concentration compared to tier-2 states.
+3. **Top Three Metro States Generate Nearly Half of National Sales:** **Maharashtra** (**₹ 2.96 Cr**, `1,840` orders), **Karnataka** (**₹ 2.44 Cr**, `1,515` orders), and **Delhi** (**₹ 2.23 Cr**, `1,444` orders) account for **49.0%** of total revenue, showing strong urban demand concentration compared to tier-2 states.
 
 ## 7. Recommendations
 1. **Reduce Electronics Return Leakage Through Pre-Shipment Verification:** Introduce stricter quality checks, clearer product specification guides, and unboxing/installation support for top Electronics SKUs—addressing the **4.85%** return rate that erodes profit in our largest revenue category (**79.3%** of sales).
@@ -44,9 +44,8 @@ This interactive dashboard analyzes **10,000 e-commerce orders** across Amazon I
 ## 8. How to use the dashboard
 - **Interactive Filter Cells (`Dashboard` tab):**
   - **Filter Year (`Cell I4`):** Type `All`, `2024`, `2025`, or `2026` to filter all 8 dynamic KPI cards by year.
-  - **Filter Category (`Cell J4`):** Type `All`, `Electronics & Mobiles`, `Home & Kitchen`, `Fashion & Apparel`, `Beauty & Personal Care`, or `Books & Media` to isolate category-level KPIs.
+  - **Filter Category (`Cell J4`):** Type `All`, `Electronics & Mobiles`, `Home & Kitchen`, `Apparel & Fashion`, `Beauty & Personal Care`, or `Pantry & Groceries` to isolate category-level KPIs.
 
 ## 9. Limitations
 - **Data Scope:** The dataset covers 10 sampled Indian states over 32 months (`Jan 2024 – Aug 2026`) and does not include customer repeat-purchase IDs, marketing spend, or granular return reason codes (e.g., damaged vs. wrong item).
--
 
