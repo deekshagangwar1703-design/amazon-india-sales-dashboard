@@ -29,7 +29,9 @@ This interactive dashboard analyzes **10,000 e-commerce orders** across Amazon I
 - **Cancellation Rate %:** `=Cancelled Orders / Total Orders` → **5.00%**
 
 ## 5. Dashboard preview
-![Dashboard](Screenshots/dashboard%20 .png)
+<img width="1180" height="820" alt="IMG_6718" src="https://github.com/user-attachments/assets/3b8c83d7-9222-45b4-ac15-507974cf01cf" />
+
+
 
 ## 6. Key findings
 1. **Electronics Drives Nearly Four-Fifths of Revenue:** **Electronics & Mobiles** generates **₹ 12.36 Cr** (**79.3%** of total sales) and **₹ 2.63 Cr** in profit (**21.29%** margin), making overall business revenue heavily dependent on high-ticket electronics rather than high-frequency everyday categories like Pantry & Groceries (**₹ 15.25 Lakh**).
